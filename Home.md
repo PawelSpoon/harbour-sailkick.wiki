@@ -8,7 +8,9 @@ You will be able to see the details within the app or open the corresponding pag
 
 --
 
-I have just started the development and not all files are already uploaded.
-Tracking list handling is done, i am waiting to get an app-id from songkick.com in order to populate the upcomming events page.
+I have just started the development and all files should be available.
+Tracking list handling is done: you can add/remove artists, venues, areas to the tracking list.
+as i am waiting to get an app-id from songkick.com in order to populate the upcomming events page, i populate mainpage currently with generated data.
+response converter is done.
 
 
